@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T21:38:45Z",
+ "generated": "2026-12-11T22:41:01Z",
  "window_hours": 24,
  "all_history": false,
- "message_count": 2,
+ "message_count": 7,
  "channels_skipped_no_access": 0,
  "servers": [
   {
@@ -210,47 +210,158 @@
  "messages": [
   {
    "user": "Kattt",
-   "message": "",
-   "timestamp": "2026-12-10T01:20:25.695000+00:00",
+   "message": "oh this is cool",
+   "timestamp": "2026-12-11T02:19:24.741000+00:00",
    "channel": "kattt-log",
    "channel_id": "discord:1425960592195321907",
    "thread": null,
    "thread_id": null,
-   "reply_to": "discord:1580393675882627153",
-   "id": "discord:1580393722313711706",
+   "reply_to": "discord:1580583183307509843",
+   "id": "discord:1580770954013835425",
    "user_id": "discord:1024417977111691305",
    "is_bot": false,
-   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1580393722313711706",
+   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1580770954013835425",
    "attachments": [],
    "platform": "discord",
    "server": "ORI 1.0",
-   "server_id": "discord:1344300408893345863",
-   "reactions": [
-    {
-     "emoji": "🔥",
-     "count": 1
-    }
-   ]
+   "server_id": "discord:1344300408893345863"
   },
   {
-   "user": "Omar Shehata",
-   "message": "nice, want to see \"territories\" being captured.\n\nI'm not sure how CA is computing these territories (https://www.community-archive.org/), but I think it doesn't matter as long as the people playing the game understand how it's computed, then we can all play",
-   "timestamp": "2026-12-10T13:53:16.716000+00:00",
+   "user": "Kattt",
+   "message": "",
+   "timestamp": "2026-12-11T03:51:05.569000+00:00",
    "channel": "kattt-log",
    "channel_id": "discord:1425960592195321907",
    "thread": null,
    "thread_id": null,
-   "reply_to": "discord:1580393722313711706",
-   "id": "discord:1580583183307509843",
-   "user_id": "discord:228707291317141504",
+   "reply_to": "discord:1580583183307509843",
+   "id": "discord:1580794026158719016",
+   "user_id": "discord:1024417977111691305",
    "is_bot": false,
-   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1580583183307509843",
+   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1580794026158719016",
    "attachments": [
     {
-     "name": "image.png",
-     "url": "https://cdn.discordapp.com/attachments/1425960592195321907/1580583182732886158/image.png?ex=6b1c004c&is=6b1aaecc&hm=4d2e84d4532c514cdca59aaca63836fdc157cec88eaaa5ab5cc8bb4cba729529&",
-     "bytes": 1027807,
-     "file": "feed/media/1580583182732886158-image.png"
+     "name": "netwar-timelapse-1796960973023.mp4",
+     "url": "https://cdn.discordapp.com/attachments/1425960592195321907/1580794025693286522/netwar-timelapse-1796960973023.mp4?ex=6b1d6d69&is=6b1c1be9&hm=8a022edc3febaa42fb4a0c3ca6670fa1957d61e75253a31e435a1cb330b3e394&",
+     "bytes": 631788,
+     "file": "feed/media/1580794025693286522-netwar-timelapse-1796960973023.mp4"
+    }
+   ],
+   "platform": "discord",
+   "server": "ORI 1.0",
+   "server_id": "discord:1344300408893345863"
+  },
+  {
+   "user": "Kattt",
+   "message": "https://github.com/Kat-Stack/netwar-v2/tree/test-v2",
+   "timestamp": "2026-12-11T03:51:26.065000+00:00",
+   "channel": "kattt-log",
+   "channel_id": "discord:1425960592195321907",
+   "thread": null,
+   "thread_id": null,
+   "reply_to": null,
+   "id": "discord:1580794112125304952",
+   "user_id": "discord:1024417977111691305",
+   "is_bot": false,
+   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1580794112125304952",
+   "attachments": [],
+   "platform": "discord",
+   "server": "ORI 1.0",
+   "server_id": "discord:1344300408893345863"
+  },
+  {
+   "user": "Kattt",
+   "message": "",
+   "timestamp": "2026-12-11T03:58:32.087000+00:00",
+   "channel": "kattt-log",
+   "channel_id": "discord:1425960592195321907",
+   "thread": null,
+   "thread_id": null,
+   "reply_to": null,
+   "id": "discord:1580795898990952629",
+   "user_id": "discord:1024417977111691305",
+   "is_bot": false,
+   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1580795898990952629",
+   "attachments": [
+    {
+     "name": "netwar-timelapse-1796961486342.mp4",
+     "url": "https://cdn.discordapp.com/attachments/1425960592195321907/1580795898726846515/netwar-timelapse-1796961486342.mp4?ex=6b1d6f28&is=6b1c1da8&hm=34bd0f6801695b523336533fb0d4a1107b907477db9509dda7291d13b839c44b&",
+     "bytes": 72792,
+     "file": "feed/media/1580795898726846515-netwar-timelapse-1796961486342.mp4"
+    }
+   ],
+   "platform": "discord",
+   "server": "ORI 1.0",
+   "server_id": "discord:1344300408893345863"
+  },
+  {
+   "user": "Kattt",
+   "message": "",
+   "timestamp": "2026-12-11T03:58:48.539000+00:00",
+   "channel": "kattt-log",
+   "channel_id": "discord:1425960592195321907",
+   "thread": null,
+   "thread_id": null,
+   "reply_to": null,
+   "id": "discord:1580795967995781153",
+   "user_id": "discord:1024417977111691305",
+   "is_bot": false,
+   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1580795967995781153",
+   "attachments": [
+    {
+     "name": "player_view__timelapse.gif",
+     "url": "https://cdn.discordapp.com/attachments/1425960592195321907/1580795967953702972/player_view__timelapse.gif?ex=6b1d6f38&is=6b1c1db8&hm=d5fb73567730e3cb780871e200363612307e488c840725d8be4dda7c2de5c39d&",
+     "bytes": 58555824
+    }
+   ],
+   "platform": "discord",
+   "server": "ORI 1.0",
+   "server_id": "discord:1344300408893345863"
+  },
+  {
+   "user": "Kattt",
+   "message": "",
+   "timestamp": "2026-12-11T18:07:11.519000+00:00",
+   "channel": "kattt-log",
+   "channel_id": "discord:1425960592195321907",
+   "thread": null,
+   "thread_id": null,
+   "reply_to": null,
+   "id": "discord:1581009470568272082",
+   "user_id": "discord:1024417977111691305",
+   "is_bot": false,
+   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1581009470568272082",
+   "attachments": [
+    {
+     "name": "netwar-timelapse-1797012388443.mp4",
+     "url": "https://cdn.discordapp.com/attachments/1425960592195321907/1581009470224343070/netwar-timelapse-1797012388443.mp4?ex=6b1d8d4f&is=6b1c3bcf&hm=1ed02a89b7045d90ef3f675a731123231c282d16025c180d30c30b7633b90406&",
+     "bytes": 299806,
+     "file": "feed/media/1581009470224343070-netwar-timelapse-1797012388443.mp4"
+    }
+   ],
+   "platform": "discord",
+   "server": "ORI 1.0",
+   "server_id": "discord:1344300408893345863"
+  },
+  {
+   "user": "Kattt",
+   "message": "basic auto movement bots",
+   "timestamp": "2026-12-11T18:07:15.940000+00:00",
+   "channel": "kattt-log",
+   "channel_id": "discord:1425960592195321907",
+   "thread": null,
+   "thread_id": null,
+   "reply_to": null,
+   "id": "discord:1581009489111421018",
+   "user_id": "discord:1024417977111691305",
+   "is_bot": false,
+   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1581009489111421018",
+   "attachments": [
+    {
+     "name": "basic_ai.gif",
+     "url": "https://cdn.discordapp.com/attachments/1425960592195321907/1581009488692117515/basic_ai.gif?ex=6b1d8d53&is=6b1c3bd3&hm=7abb163dc75426e1f790cd527b96e901d08d0da5c8a182427e501390894bd393&",
+     "bytes": 37252311,
+     "file": "feed/media/1581009488692117515-basic_ai.gif"
     }
    ],
    "platform": "discord",
