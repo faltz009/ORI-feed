@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T20:37:20Z",
+ "generated": "2026-12-14T23:54:35Z",
  "window_hours": 24,
  "all_history": false,
- "message_count": 1,
+ "message_count": 0,
  "channels_skipped_no_access": 0,
  "servers": [
   {
    "name": "ORI 1.0",
    "id": "1344300408893345863",
    "icon": "https://cdn.discordapp.com/icons/1344300408893345863/6736f5a7aaeedb531cf0950ecb31cd52.png?size=128",
-   "member_count": 107,
+   "member_count": 106,
    "member_aliases": [
     "aaronkriegman",
     "aka",
@@ -134,8 +134,6 @@
     "ori",
     "othmangba",
     "owlcyon",
-    "paloma",
-    "palomasupremacy",
     "patcon",
     "piixiidust",
     "pixiedust",
@@ -207,24 +205,5 @@
    }
   }
  ],
- "messages": [
-  {
-   "user": "Hephaistos Fnord",
-   "message": "@Kattt @Omar Shehata you should join https://forum.osaidefense.org/?signup=true and observe.",
-   "timestamp": "2026-12-13T14:22:42.642000+00:00",
-   "channel": "kattt-log",
-   "channel_id": "discord:1425960592195321907",
-   "thread": null,
-   "thread_id": null,
-   "reply_to": null,
-   "id": "discord:1581677753734791270",
-   "user_id": "discord:266055440306143232",
-   "is_bot": false,
-   "url": "https://discord.com/channels/1344300408893345863/1425960592195321907/1581677753734791270",
-   "attachments": [],
-   "platform": "discord",
-   "server": "ORI 1.0",
-   "server_id": "discord:1344300408893345863"
-  }
- ]
+ "messages": []
 }
