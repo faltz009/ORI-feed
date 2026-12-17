@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T16:29:59Z",
+ "generated": "2026-12-17T12:05:49Z",
  "window_hours": 24,
  "all_history": false,
- "message_count": 0,
+ "message_count": 2,
  "channels_skipped_no_access": 0,
  "servers": [
   {
@@ -205,5 +205,48 @@
    }
   }
  ],
- "messages": []
+ "messages": [
+  {
+   "user": "seon",
+   "message": "https://www.fieldbuilding.org/apply \nshould we apply to this?",
+   "timestamp": "2026-12-16T23:40:12.880000+00:00",
+   "channel": "general",
+   "channel_id": "discord:1344300408893345866",
+   "thread": null,
+   "thread_id": null,
+   "reply_to": null,
+   "id": "discord:1582905217798770828",
+   "user_id": "discord:1039561042256203837",
+   "is_bot": false,
+   "url": "https://discord.com/channels/1344300408893345863/1344300408893345866/1582905217798770828",
+   "attachments": [],
+   "platform": "discord",
+   "server": "ORI 1.0",
+   "server_id": "discord:1344300408893345863",
+   "reactions": [
+    {
+     "emoji": "🔥",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "user": "Benjamin Isaac",
+   "message": "ABSOLUTELY! @Alex for your stuff this fits very well - although perhaps it's already farther along than they're looking for",
+   "timestamp": "2026-12-16T23:51:54.093000+00:00",
+   "channel": "general",
+   "channel_id": "discord:1344300408893345866",
+   "thread": null,
+   "thread_id": null,
+   "reply_to": "discord:1582905217798770828",
+   "id": "discord:1582908158899261641",
+   "user_id": "discord:1004926447313498122",
+   "is_bot": false,
+   "url": "https://discord.com/channels/1344300408893345863/1344300408893345866/1582908158899261641",
+   "attachments": [],
+   "platform": "discord",
+   "server": "ORI 1.0",
+   "server_id": "discord:1344300408893345863"
+  }
+ ]
 }
