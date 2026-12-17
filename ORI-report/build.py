@@ -7,7 +7,7 @@ import argparse
 import json
 import re
 import sys
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 
@@ -33,6 +33,12 @@ def arguments(config: dict) -> argparse.Namespace:
         "--days", type=int, default=int(config.get("window_days", 30)), metavar="N"
     )
     parser.add_argument("--history", default=str(DEFAULT_HISTORY), metavar="DIR")
+    parser.add_argument(
+        "--until",
+        default=None,
+        metavar="YYYY-MM-DD",
+        help="Optional inclusive UTC cutoff date for building an archived snapshot",
+    )
     return parser.parse_args()
 
 
@@ -103,6 +109,7 @@ def build_server_report(
     history: Path,
     reference: "ReferenceData",
     feed: dict,
+    until: datetime | None = None,
 ) -> dict:
     """Reduce one server's canonical records into its report aggregate."""
     eligible = []
@@ -114,6 +121,8 @@ def build_server_report(
             continue
         observed_at = parse_time(record.get("timestamp"))
         if observed_at is None:
+            continue
+        if until is not None and observed_at > until:
             continue
         display = record.get("user") or "?"
         aliases.update(ALIAS_WORD.findall(display.lower()))
@@ -240,10 +249,14 @@ def main() -> None:
         key=lambda server_id: -len(by_server[server_id]),
     )
 
+    until = None
+    if args.until:
+        until = datetime.fromisoformat(f"{args.until}T23:59:59+00:00").astimezone(timezone.utc)
+
     built = []
     for server_id in order:
         report = build_server_report(
-            server_id, by_server[server_id], config, args.days, history, reference, feed
+            server_id, by_server[server_id], config, args.days, history, reference, feed, until=until
         )
         bare_id = server_id.split(":", 1)[-1]
         path = OUTPUT_DIR / f"weather-{bare_id}.json"

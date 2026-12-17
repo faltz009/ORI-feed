@@ -1,8 +1,10 @@
 name: daily feed
 
 on:
-  schedule:
-    - cron: "0 6 * * *"   # daily, 06:00 UTC
+  # Daily schedule paused so the archived Aug 2026 snapshot stays live as a demo.
+  # Re-enable cron if the Discord server becomes active again.
+  # schedule:
+  #   - cron: "0 6 * * *"   # daily, 06:00 UTC
   workflow_dispatch:        # manual runs from the Actions tab
 
 permissions:
